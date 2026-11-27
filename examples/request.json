@@ -1,0 +1,31 @@
+{
+  "initial_cash": 60000,
+  "initial_positions": [
+    { "symbol": "600000", "quantity": 1000 }
+  ],
+  "orders": [
+    { "order_id": "buy-0603", "date": "2024-06-03", "symbol": "600000", "side": "buy",  "price": 100, "quantity": 200 },
+    { "order_id": "buy-record-day-1", "date": "2024-06-04", "symbol": "600000", "side": "buy", "price": 100, "quantity": 400 },
+    { "order_id": "buy-record-day-2-rejected", "date": "2024-06-04", "symbol": "600000", "side": "buy", "price": 100, "quantity": 100 },
+    { "order_id": "buy-before-pay-rejected", "date": "2024-06-07", "symbol": "600000", "side": "buy", "price": 100, "quantity": 100 },
+    { "order_id": "buy-payday-1-filled", "date": "2024-06-10", "symbol": "600000", "side": "buy", "price": 100, "quantity": 500 },
+    { "order_id": "buy-payday-2-filled", "date": "2024-06-10", "symbol": "600000", "side": "buy", "price": 100, "quantity": 300 },
+    { "order_id": "buy-payday-3-rejected", "date": "2024-06-10", "symbol": "600000", "side": "buy", "price": 100, "quantity": 1 },
+    { "order_id": "buy-after-clawback-rejected", "date": "2024-06-12", "symbol": "600000", "side": "buy", "price": 100, "quantity": 10 },
+    { "order_id": "sell-oversize-rejected", "date": "2024-06-13", "symbol": "600000", "side": "sell", "price": 101, "quantity": 2401 },
+    { "order_id": "sell-all-filled", "date": "2024-06-13", "symbol": "600000", "side": "sell", "price": 101, "quantity": 2400 }
+  ],
+  "dividends": [
+    {
+      "dividend_id": "div-600000-2023",
+      "symbol": "600000",
+      "record_date": "2024-06-04",
+      "payment_date": "2024-06-10",
+      "announcements": [
+        { "date": "2024-05-28", "amount_per_share": 40 },
+        { "date": "2024-06-10", "amount_per_share": 50 },
+        { "date": "2024-06-12", "amount_per_share": 45 }
+      ]
+    }
+  ]
+}
